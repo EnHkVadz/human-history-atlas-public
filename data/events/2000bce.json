@@ -1,0 +1,15 @@
+[
+  {
+    "id": "Q4178415",
+    "title": "Mount Tai earthquake",
+    "description": "first earthquake recorded in history",
+    "yearStart": -1830,
+    "yearEnd": -1830,
+    "lat": 36.255833,
+    "lng": 117.1075,
+    "category": "disaster",
+    "locationName": "Mount Tai",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Tai_earthquake",
+    "wikidataQid": "Q4178415"
+  }
+]

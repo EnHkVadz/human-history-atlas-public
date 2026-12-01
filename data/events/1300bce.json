@@ -1,0 +1,80 @@
+[
+  {
+    "id": "Q51885901",
+    "title": "Destruction of Ugarit",
+    "description": "destruction of Ugarit at the end of the Bronze Age",
+    "yearStart": -1184,
+    "yearEnd": -1184,
+    "lat": 35.601944,
+    "lng": 35.785556,
+    "category": "battle",
+    "locationName": "Ugarit",
+    "wikipediaUrl": null,
+    "wikidataQid": "Q51885901"
+  },
+  {
+    "id": "Q844639",
+    "title": "Battle of Djahy",
+    "description": "ancient battle between Egypt and the Sea Peoples",
+    "yearStart": -1177,
+    "yearEnd": -1177,
+    "lat": 32.7667,
+    "lng": 35.3333,
+    "category": "battle",
+    "locationName": "",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Djahy",
+    "wikidataQid": "Q844639"
+  },
+  {
+    "id": "Q1036947",
+    "title": "Battle of the Delta",
+    "description": "battle between Egypt under Ramses III and the Sea Peoples",
+    "yearStart": -1177,
+    "yearEnd": -1177,
+    "lat": 30.9,
+    "lng": 31.11666667,
+    "category": "battle",
+    "locationName": "Nile Delta",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_the_Delta",
+    "wikidataQid": "Q1036947"
+  },
+  {
+    "id": "Q30918414",
+    "title": "Battle of Ulai",
+    "description": "c. 1110 BCE battle",
+    "yearStart": -1109,
+    "yearEnd": -1109,
+    "lat": 31.782302,
+    "lng": 47.869402,
+    "category": "battle",
+    "locationName": "Karkheh River",
+    "wikipediaUrl": null,
+    "wikidataQid": "Q30918414"
+  },
+  {
+    "id": "Q30918414",
+    "title": "Battle of Ulai",
+    "description": "c. 1110 BCE battle",
+    "yearStart": -1109,
+    "yearEnd": -1109,
+    "lat": 33.095856,
+    "lng": 47.526058,
+    "category": "battle",
+    "locationName": "Karkheh River",
+    "wikipediaUrl": null,
+    "wikidataQid": "Q30918414"
+  },
+  {
+    "id": "Q139750750",
+    "title": "Aramaization of Assyria",
+    "description": "arameanizing Assyria (ancient history)",
+    "yearStart": -1200,
+    "yearEnd": -1200,
+    "lat": 32.8,
+    "lng": 35.6,
+    "category": "war",
+    "locationName": "Near East",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Aramaization_of_Assyria",
+    "wikidataQid": "Q139750750"
+  }
+]

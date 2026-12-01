@@ -1,0 +1,15 @@
+[
+  {
+    "id": "Q6818046",
+    "title": "Mercato eruption",
+    "description": "Volcanic eruption",
+    "yearStart": -6940,
+    "yearEnd": -6940,
+    "lat": 40.82261,
+    "lng": 14.42919,
+    "category": "disaster",
+    "locationName": "Mount Vesuvius",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Mercato_eruption",
+    "wikidataQid": "Q6818046"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "Q47220800",
+    "title": "Battle of Giants",
+    "description": "2492 BCE legendary battle",
+    "yearStart": -2491,
+    "yearEnd": -2491,
+    "lat": 37.574444444,
+    "lng": 43.740833333,
+    "category": "battle",
+    "locationName": "Hakkâri",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Hayots_Dzor",
+    "wikidataQid": "Q47220800"
+  },
+  {
+    "id": "Q2407681",
+    "title": "War between Lagash and Umma",
+    "description": "war",
+    "yearStart": -2500,
+    "yearEnd": -2500,
+    "lat": 32.0,
+    "lng": 45.5,
+    "category": "war",
+    "locationName": "Sumer",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Umma%E2%80%93Lagash_war",
+    "wikidataQid": "Q2407681"
+  },
+  {
+    "id": "Q2407681",
+    "title": "War between Lagash and Umma",
+    "description": "war",
+    "yearStart": -2500,
+    "yearEnd": -2500,
+    "lat": 33.7,
+    "lng": 43.5,
+    "category": "war",
+    "locationName": "Mesopotamia",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Umma%E2%80%93Lagash_war",
+    "wikidataQid": "Q2407681"
+  }
+]

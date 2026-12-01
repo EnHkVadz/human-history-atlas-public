@@ -1,0 +1,28 @@
+[
+  {
+    "id": "Q3119150",
+    "title": "Elamite War",
+    "description": "1765-1763 BCE war",
+    "yearStart": -1764,
+    "yearEnd": -1764,
+    "lat": 28.0,
+    "lng": 45.0,
+    "category": "war",
+    "locationName": "Middle East",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Elamite_War",
+    "wikidataQid": "Q3119150"
+  },
+  {
+    "id": "Q140065838",
+    "title": "Q140065838",
+    "description": "",
+    "yearStart": -1784,
+    "yearEnd": -1784,
+    "lat": -21.243116,
+    "lng": 55.707236,
+    "category": "disaster",
+    "locationName": "Piton de la Fournaise",
+    "wikipediaUrl": null,
+    "wikidataQid": "Q140065838"
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "Q140065577",
+    "title": "Q140065577",
+    "description": "",
+    "yearStart": -2794,
+    "yearEnd": -2794,
+    "lat": -21.243116,
+    "lng": 55.707236,
+    "category": "disaster",
+    "locationName": "Piton de la Fournaise",
+    "wikipediaUrl": null,
+    "wikidataQid": "Q140065577"
+  },
+  {
+    "id": "Q140065584",
+    "title": "Q140065584",
+    "description": "",
+    "yearStart": -2764,
+    "yearEnd": -2764,
+    "lat": -21.243116,
+    "lng": 55.707236,
+    "category": "disaster",
+    "locationName": "Piton de la Fournaise",
+    "wikipediaUrl": null,
+    "wikidataQid": "Q140065584"
+  }
+]

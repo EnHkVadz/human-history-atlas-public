@@ -1,0 +1,28 @@
+[
+  {
+    "id": "Q63888621",
+    "title": "Pomici di Base",
+    "description": "eruption",
+    "yearStart": -17000,
+    "yearEnd": -17000,
+    "lat": 40.816,
+    "lng": 14.43,
+    "category": "disaster",
+    "locationName": "Mount Vesuvius",
+    "wikipediaUrl": null,
+    "wikidataQid": "Q63888621"
+  },
+  {
+    "id": "Q63888621",
+    "title": "Pomici di Base",
+    "description": "eruption",
+    "yearStart": -17000,
+    "yearEnd": -17000,
+    "lat": 40.816,
+    "lng": 14.43,
+    "category": "disaster",
+    "locationName": "Mount Somma",
+    "wikipediaUrl": null,
+    "wikidataQid": "Q63888621"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "Q1273506",
+    "title": "Battle of Muye",
+    "description": "battle in ancient China ending the Shang dynasty and beginning Zhou, tentatively dated to c. 1046 BCE",
+    "yearStart": -1045,
+    "yearEnd": -1045,
+    "lat": 35.31607,
+    "lng": 113.89585,
+    "category": "battle",
+    "locationName": "Muye District",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Muye",
+    "wikidataQid": "Q1273506"
+  },
+  {
+    "id": "Q4871727",
+    "title": "Battle of Michmash",
+    "description": "1025 BCE biblical battle fought between Israelites and Philistines",
+    "yearStart": -1024,
+    "yearEnd": -1024,
+    "lat": 31.871945,
+    "lng": 35.27607,
+    "category": "battle",
+    "locationName": "Michmash",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Michmash",
+    "wikidataQid": "Q4871727"
+  },
+  {
+    "id": "Q110197514",
+    "title": "War in Gilboa",
+    "description": "",
+    "yearStart": -1009,
+    "yearEnd": -1009,
+    "lat": 32.433888888,
+    "lng": 35.414444444,
+    "category": "battle",
+    "locationName": "Mount Gilboa",
+    "wikipediaUrl": null,
+    "wikidataQid": "Q110197514"
+  }
+]

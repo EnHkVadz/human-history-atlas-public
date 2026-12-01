@@ -1,0 +1,28 @@
+[
+  {
+    "id": "Q113677759",
+    "title": "Sumer–Elam War",
+    "description": "war between Sumer and Elam in circa 2700 BCE",
+    "yearStart": -2600,
+    "yearEnd": -2600,
+    "lat": 33.7,
+    "lng": 43.5,
+    "category": "war",
+    "locationName": "Mesopotamia",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Sumer%E2%80%93Elam_war",
+    "wikidataQid": "Q113677759"
+  },
+  {
+    "id": "Q113677759",
+    "title": "Sumer–Elam War",
+    "description": "war between Sumer and Elam in circa 2700 BCE",
+    "yearStart": -2600,
+    "yearEnd": -2600,
+    "lat": 36.283333,
+    "lng": 59.05,
+    "category": "war",
+    "locationName": "Iranian plateau",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Sumer%E2%80%93Elam_war",
+    "wikidataQid": "Q113677759"
+  }
+]

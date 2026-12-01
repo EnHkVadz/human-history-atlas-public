@@ -1,0 +1,15 @@
+[
+  {
+    "id": "Q3612703",
+    "title": "Zanclean flood",
+    "description": "theoretical refilling of the Mediterranean Sea between the Miocene and Pliocene Epochs",
+    "yearStart": -5330000,
+    "yearEnd": -5330000,
+    "lat": 38.0,
+    "lng": 17.0,
+    "category": "disaster",
+    "locationName": "Mediterranean Sea",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Zanclean_flood",
+    "wikidataQid": "Q3612703"
+  }
+]

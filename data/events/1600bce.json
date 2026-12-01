@@ -1,0 +1,28 @@
+[
+  {
+    "id": "Q11908709",
+    "title": "Battle of Apameia",
+    "description": "battle",
+    "yearStart": -1500,
+    "yearEnd": -1500,
+    "lat": 35.41833333,
+    "lng": 36.39861111,
+    "category": "battle",
+    "locationName": "Apamea",
+    "wikipediaUrl": null,
+    "wikidataQid": "Q11908709"
+  },
+  {
+    "id": "Q733364",
+    "title": "Battle of Megiddo",
+    "description": "ancient battle between the Egyptian Empire and Canaanite rebels",
+    "yearStart": -1456,
+    "yearEnd": -1456,
+    "lat": 32.585277777,
+    "lng": 35.184444444,
+    "category": "battle",
+    "locationName": "Tel Megiddo",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(15th_century_BC)",
+    "wikidataQid": "Q733364"
+  }
+]

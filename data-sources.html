@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>数据来源与许可 · 人类历史地图集</title>
+    <style>
+      :root { color-scheme: dark light; }
+      body {
+        margin: 0 auto;
+        max-width: 48rem;
+        padding: 2rem clamp(1rem, 5vw, 3rem);
+        font: 1rem/1.7 system-ui, sans-serif;
+        overflow-wrap: anywhere;
+      }
+      h1, h2 { line-height: 1.25; }
+      h2 { margin-top: 2rem; }
+      ul { padding-inline-start: 1.4rem; }
+      li + li { margin-top: 0.85rem; }
+      a { text-underline-offset: 0.18em; }
+      a:focus-visible { outline-offset: 0.2em; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav aria-label="地图导航"><a href="./">返回人类历史地图集</a></nav>
+      <h1>数据来源与许可</h1>
+
+      <section>
+        <h2>历史疆域与底图</h2>
+        <ul>
+          <li>历史政体和政治关系疆域来自 J. S. Bennett、E. Mutch、A. Tollefson 等人与 Seshat Global History Databank 的 Cliopatria 项目。本站统一字段、调整坐标精度、按年代切片并添加配色。
+            <a href="https://github.com/Seshat-Global-History-Databank/cliopatria">原始数据</a> ·
+            <a href="https://doi.org/10.1038/s41597-025-04516-9">研究论文</a> ·
+            <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+          </li>
+          <li>海陆底图、现代国界、现代省州参照和事件省州匹配来自公版 Natural Earth 1:110m 及 1:10m Admin-1 v5.1.2。
+            <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth 使用条款</a>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>历史行政区划</h2>
+        <ul>
+          <li>美国历史州和领地来自 Newberry Library 的 <cite>Atlas of Historical County Boundaries</cite>。本站按适用日期切片，并提取相邻区划的边界。
+            <a href="https://digital.newberry.org/ahcb/">Newberry 图集</a> ·
+            <a href="https://www.loc.gov/item/2018487899/">美国国会图书馆数据记录与 CC0</a>
+          </li>
+          <li>罗马行省公元 117 年及公元 303–324 年来自 Matthew Polk 与 Harvard Mapping Past Societies / Digital Atlas of Roman and Medieval Civilizations（DARMC），依据 Richard J. A. Talbert 主编的 <cite>Barrington Atlas of the Greek and Roman World</cite> 第 100、101 图。本站合并同名行省并简化边界。下列两个本站派生文件以 CC BY-NC-SA 4.0 提供，供非商业使用，分享改编版须沿用该许可。
+            <a href="./data/admin1/historical-rome-117.json">公元 117 年数据</a> ·
+            <a href="./data/admin1/historical-rome-verona.json">公元 303–324 年数据</a> ·
+            <a href="https://darmc.harvard.edu/map-sources">原始地图来源</a> ·
+            <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>
+          </li>
+          <li>奥斯曼 1893 年区划参考来自 Emre Amasyalı 的 <cite>Ottoman Anatolia Schooling HGIS</cite>，由 R. Huber 1899 年图件和普查资料重建。本站把卡扎合并到省和直属桑贾克，并简化边界。原项目引用 Kemal H. Karpat《Ottoman Population, 1830–1914》、American Board of Commissioners for Foreign Missions 年报和奥斯曼教育部《Maarif Salnamesi》。
+            <a href="https://github.com/emreamasyali/ottoman-anatolia-schooling-hgis/tree/d89704465b6f7f962ba9612c334100fbfc854874">数据及引文</a> ·
+            <a href="https://www.loc.gov/resource/g7431f.ct002181/">Huber 原图</a> ·
+            <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+          </li>
+          <li>法国 1789 年选区来自 Victor Gay、Paula E. Gobbi、Marc Goñi 的 <cite>Bailliages in 1789 France</cite>，依据 Armand Brette 的图集。本站从相邻选区提取共边并整理中文名称。
+            <a href="https://doi.org/10.7910/DVN/T8UXHK">Harvard Dataverse 数据</a> ·
+            <a href="https://doi.org/10.1016/j.jhg.2024.03.008">研究论文</a> ·
+            <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+          </li>
+          <li>奥地利帝国 1860 年领地来自 Anna Piechl、Peter Paul Marckhgott-Sanabria 与奥地利科学院 HistoGIS，依据 Anton Floder 的历史地图，并采用多份历史图件、Census Mosaic 与 OpenStreetMap 数据校订。本站简化边界并整理中文名称。OpenStreetMap 数据及其数据库改编按 ODbL 1.0 提供。
+            <a href="./data/admin1/historical-austrian-1860.json">本站区划数据</a> ·
+            <a href="https://histogis.acdh.oeaw.ac.at/shapes/source/detail/132">HistoGIS 数据及完整引文</a> ·
+            <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">HistoGIS CC BY 4.0</a> ·
+            <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors · ODbL 1.0</a>
+          </li>
+          <li>神圣罗马帝国行政圈来自 Anna Piechl 与奥地利科学院 HistoGIS。HistoGIS 按 Andreas Kunz、Joachim Robert Moeschl 的 IEG-MAPS 1512 年地图矢量化，以 OpenStreetMap 底图配准，本站进一步简化边界并整理中文名称。IEG-MAPS 原图及其派生部分按 CC BY-NC 4.0 使用。
+            <a href="https://histogis.acdh.oeaw.ac.at/shapes/source/detail/216">HistoGIS 数据及完整引文</a> ·
+            <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">HistoGIS CC BY 4.0</a> ·
+            <a href="https://www.ieg-maps.uni-mainz.de/mapsp/mapp512RKreise.htm">© IEG / A. Kunz 2013 原图 · CC BY-NC 4.0</a> ·
+            <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>历史事件、史前遗址与迁徙</h2>
+        <ul>
+          <li>基础事件、世界遗产列入、博物馆开放及部分地点坐标来自 Wikidata 结构化数据。按需显示的 Wikipedia 文字为条目介绍节选，使用 CC BY-SA 4.0，详情里的原文链接可查看作者编辑记录。
+            <a href="https://www.wikidata.org/wiki/Wikidata:Licensing">Wikidata CC0</a> ·
+            <a href="https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/en">Wikimedia 使用条款</a>
+          </li>
+          <li>显著历史地震来自 NOAA/NCEI 的 NCEI/WDS Global Significant Earthquake Database。本站择取目录字段并生成双语介绍，各事件保留原始记录链接。
+            <a href="https://doi.org/10.7289/V5TD9V7K">NOAA 数据与引用 DOI</a> ·
+            <a href="https://catalog.data.gov/dataset/ncei-wds-global-significant-earthquake-database-2150-bc-to-present">CC0 数据记录</a>
+          </li>
+          <li>增补的政治事件根据档案核对日期、地点及发生的行为，介绍为本站编写，原始材料可从事件详情打开。</li>
+          <li>史前遗址、早期迁徙及历史迁徙路线是根据考古和历史资料整理的选例，路线为示意。公开版显示遗址和迁徙路线，古人类分布面须取得权利人授权后才能转载。
+            <a href="https://www.arcgis.com/home/item.html?id=5ea1cca39be845b2acee7650d0bd7fd2">原 ArcGIS 分布区数据的使用条款</a>
+          </li>
+        </ul>
+      </section>
+
+      <p><a href="./software-licenses.md">第三方软件许可</a></p>
+    </main>
+  </body>
+</html>

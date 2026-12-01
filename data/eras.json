@@ -1,0 +1,18 @@
+[
+  {"name":"Lower Paleolithic","yearStart":-3000000,"yearEnd":-300000,"color":"#8B4513"},
+  {"name":"Middle Paleolithic","yearStart":-300000,"yearEnd":-50000,"color":"#A0522D"},
+  {"name":"Upper Paleolithic","yearStart":-50000,"yearEnd":-10000,"color":"#CD853F"},
+  {"name":"Mesolithic","yearStart":-10000,"yearEnd":-5000,"color":"#DAA520"},
+  {"name":"Neolithic","yearStart":-5000,"yearEnd":-3000,"color":"#BDB76B"},
+  {"name":"Bronze Age","yearStart":-3000,"yearEnd":-1200,"color":"#CD853F"},
+  {"name":"Iron Age","yearStart":-1200,"yearEnd":-500,"color":"#8B8682"},
+  {"name":"Classical Antiquity","yearStart":-500,"yearEnd":476,"color":"#9370DB"},
+  {"name":"Early Middle Ages","yearStart":476,"yearEnd":1000,"color":"#6A5ACD"},
+  {"name":"High Middle Ages","yearStart":1000,"yearEnd":1300,"color":"#483D8B"},
+  {"name":"Late Middle Ages","yearStart":1300,"yearEnd":1500,"color":"#4B0082"},
+  {"name":"Early Modern","yearStart":1500,"yearEnd":1800,"color":"#228B22"},
+  {"name":"Industrial Age","yearStart":1800,"yearEnd":1914,"color":"#2E8B57"},
+  {"name":"World Wars","yearStart":1914,"yearEnd":1945,"color":"#8B0000"},
+  {"name":"Cold War","yearStart":1945,"yearEnd":1991,"color":"#1E90FF"},
+  {"name":"Modern","yearStart":1991,"yearEnd":2026,"color":"#00CED1"}
+]

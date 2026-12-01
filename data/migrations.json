@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "silk-road-land",
+    "name": "Silk Road (Land Route)",
+    "description": "Network of trade routes connecting China with Central Asia, Persia, and the Mediterranean. Peak activity from Han Dynasty to Mongol Empire, declining after maritime routes opened.",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          109,
+          34
+        ],
+        [
+          104,
+          36
+        ],
+        [
+          98,
+          40
+        ],
+        [
+          88,
+          42
+        ],
+        [
+          80,
+          42
+        ],
+        [
+          75,
+          40
+        ],
+        [
+          72,
+          39
+        ],
+        [
+          67,
+          37
+        ],
+        [
+          60,
+          36
+        ],
+        [
+          55,
+          34
+        ],
+        [
+          51,
+          35
+        ],
+        [
+          45,
+          35
+        ],
+        [
+          37,
+          37
+        ],
+        [
+          33,
+          40
+        ],
+        [
+          29,
+          41
+        ],
+        [
+          12,
+          42
+        ],
+        [
+          10,
+          44
+        ]
+      ]
+    },
+    "yearStart": -130,
+    "yearEnd": 1450,
+    "direction": "bidirectional",
+    "source": "Frankopan (2015); Wood (2002)"
+  },
+  {
+    "id": "silk-road-maritime",
+    "name": "Maritime Silk Road",
+    "description": "Sea trade route from China through Southeast Asia to India, Arabia, and East Africa, carrying spices, silk, ceramics, and ideas.",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          121,
+          30
+        ],
+        [
+          118,
+          24
+        ],
+        [
+          115,
+          22
+        ],
+        [
+          110,
+          20
+        ],
+        [
+          108,
+          14
+        ],
+        [
+          106,
+          10
+        ],
+        [
+          104,
+          2
+        ],
+        [
+          100,
+          2
+        ],
+        [
+          98,
+          8
+        ],
+        [
+          92,
+          12
+        ],
+        [
+          88,
+          15
+        ],
+        [
+          80,
+          8
+        ],
+        [
+          76,
+          6
+        ],
+        [
+          72,
+          18
+        ],
+        [
+          68,
+          22
+        ],
+        [
+          60,
+          24
+        ],
+        [
+          56,
+          22
+        ],
+        [
+          52,
+          16
+        ],
+        [
+          50,
+          14
+        ],
+        [
+          45,
+          10
+        ],
+        [
+          40,
+          15
+        ],
+        [
+          36,
+          10
+        ],
+        [
+          32,
+          -2
+        ],
+        [
+          37,
+          -6
+        ],
+        [
+          40,
+          -10
+        ],
+        [
+          25,
+          -25
+        ],
+        [
+          18,
+          -35
+        ]
+      ]
+    },
+    "yearStart": 0,
+    "yearEnd": 1600,
+    "direction": "bidirectional",
+    "source": "Chaudhuri (1985); Hall (2011)"
+  },
+  {
+    "id": "trans-saharan-trade",
+    "name": "Trans-Saharan Trade",
+    "description": "Gold, salt, and slave caravans crossing the Sahara, connecting West African empires (Ghana, Mali, Songhai) with North Africa and the Mediterranean.",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -6,
+          32
+        ],
+        [
+          -5,
+          30
+        ],
+        [
+          -3,
+          27
+        ],
+        [
+          0,
+          24
+        ],
+        [
+          -2,
+          20
+        ],
+        [
+          3,
+          30
+        ],
+        [
+          5,
+          27
+        ],
+        [
+          8,
+          24
+        ],
+        [
+          10,
+          20
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          10,
+          35
+        ],
+        [
+          8,
+          32
+        ],
+        [
+          5,
+          28
+        ],
+        [
+          0,
+          24
+        ],
+        [
+          -5,
+          18
+        ]
+      ]
+    },
+    "yearStart": 700,
+    "yearEnd": 1600,
+    "direction": "bidirectional",
+    "source": "Austen (2010); Lydon (2009)"
+  },
+  {
+    "id": "indian-ocean-trade",
+    "name": "Indian Ocean Trade Network",
+    "description": "Monsoon-driven trade connecting East Africa, Arabia, India, and Southeast Asia — the world's richest maritime trade zone before the European voyages.",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          40,
+          -12
+        ],
+        [
+          38,
+          -3
+        ],
+        [
+          45,
+          5
+        ],
+        [
+          48,
+          12
+        ],
+        [
+          50,
+          16
+        ],
+        [
+          56,
+          24
+        ],
+        [
+          60,
+          22
+        ],
+        [
+          65,
+          20
+        ],
+        [
+          70,
+          18
+        ],
+        [
+          73,
+          15
+        ],
+        [
+          78,
+          8
+        ],
+        [
+          80,
+          6
+        ],
+        [
+          85,
+          5
+        ],
+        [
+          90,
+          5
+        ],
+        [
+          96,
+          2
+        ],
+        [
+          100,
+          2
+        ],
+        [
+          104,
+          -3
+        ],
+        [
+          107,
+          -6
+        ],
+        [
+          110,
+          -6
+        ]
+      ]
+    },
+    "yearStart": -100,
+    "yearEnd": 1500,
+    "direction": "bidirectional",
+    "source": "Abu-Lughod (1989); Pearson (2003)"
+  },
+  {
+    "id": "columbian-exchange",
+    "name": "Columbian Exchange",
+    "description": "Trans-Atlantic exchange of goods, crops, animals, diseases, and peoples between the Old and New Worlds, beginning with Columbus's 1492 voyage.",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -6,
+          37
+        ],
+        [
+          -10,
+          35
+        ],
+        [
+          -20,
+          30
+        ],
+        [
+          -30,
+          25
+        ],
+        [
+          -40,
+          18
+        ],
+        [
+          -50,
+          20
+        ],
+        [
+          -60,
+          22
+        ],
+        [
+          -70,
+          24
+        ],
+        [
+          -75,
+          23
+        ],
+        [
+          -80,
+          21
+        ],
+        [
+          -85,
+          19
+        ],
+        [
+          -90,
+          17
+        ],
+        [
+          -95,
+          18
+        ],
+        [
+          -100,
+          20
+        ]
+      ]
+    },
+    "yearStart": 1492,
+    "yearEnd": 1800,
+    "direction": "bidirectional",
+    "source": "Crosby (1972); Mann (2011)"
+  },
+  {
+    "id": "indo-european-migration",
+    "name": "Indo-European Migrations",
+    "description": "Spread of Indo-European speakers from the Pontic-Caspian steppe across Europe and South Asia, transforming the linguistic and cultural landscape (~4000–1000 BCE).",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          36,
+          47
+        ],
+        [
+          30,
+          50
+        ],
+        [
+          20,
+          53
+        ],
+        [
+          10,
+          55
+        ],
+        [
+          36,
+          47
+        ],
+        [
+          40,
+          45
+        ],
+        [
+          45,
+          42
+        ],
+        [
+          50,
+          38
+        ],
+        [
+          55,
+          35
+        ],
+        [
+          60,
+          32
+        ],
+        [
+          65,
+          30
+        ],
+        [
+          70,
+          28
+        ],
+        [
+          36,
+          47
+        ],
+        [
+          30,
+          42
+        ],
+        [
+          25,
+          40
+        ],
+        [
+          20,
+          42
+        ],
+        [
+          12,
+          42
+        ],
+        [
+          5,
+          48
+        ]
+      ]
+    },
+    "yearStart": -4000,
+    "yearEnd": -1000,
+    "direction": "outward",
+    "source": "Anthony (2007); Mallory (1989)"
+  },
+  {
+    "id": "bantu-expansion",
+    "name": "Bantu Expansion",
+    "description": "Major demographic event — Bantu-speaking peoples spread from West-Central Africa across sub-Saharan Africa, bringing agriculture, ironworking, and new languages (~3000 BCE–500 CE).",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          10,
+          5
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          15,
+          0
+        ],
+        [
+          18,
+          -3
+        ],
+        [
+          20,
+          -5
+        ],
+        [
+          25,
+          -8
+        ],
+        [
+          30,
+          -10
+        ],
+        [
+          35,
+          -15
+        ],
+        [
+          38,
+          -20
+        ],
+        [
+          15,
+          0
+        ],
+        [
+          20,
+          2
+        ],
+        [
+          25,
+          5
+        ],
+        [
+          30,
+          0
+        ],
+        [
+          35,
+          -2
+        ],
+        [
+          38,
+          2
+        ]
+      ]
+    },
+    "yearStart": -3000,
+    "yearEnd": 500,
+    "direction": "outward",
+    "source": "Ehret (2001); Phillipson (2005)"
+  },
+  {
+    "id": "slavic-migration",
+    "name": "Slavic Migrations",
+    "description": "Expansion of Slavic-speaking peoples from their homeland into Central, Eastern, and Southern Europe during the Early Middle Ages (~500–900 CE).",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          30,
+          50
+        ],
+        [
+          25,
+          52
+        ],
+        [
+          20,
+          52
+        ],
+        [
+          14,
+          50
+        ],
+        [
+          30,
+          50
+        ],
+        [
+          28,
+          48
+        ],
+        [
+          24,
+          45
+        ],
+        [
+          20,
+          43
+        ],
+        [
+          18,
+          42
+        ],
+        [
+          30,
+          50
+        ],
+        [
+          35,
+          55
+        ],
+        [
+          40,
+          58
+        ],
+        [
+          38,
+          60
+        ]
+      ]
+    },
+    "yearStart": 500,
+    "yearEnd": 900,
+    "direction": "outward",
+    "source": "Barford (2001); Curta (2001)"
+  },
+  {
+    "id": "atlantic-slave-trade",
+    "name": "Transatlantic Slave Trade",
+    "description": "Forced migration of approximately 12.5 million Africans across the Atlantic, primarily to the Americas, between the 16th and 19th centuries.",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -16,
+          14
+        ],
+        [
+          -20,
+          15
+        ],
+        [
+          -30,
+          18
+        ],
+        [
+          -40,
+          16
+        ],
+        [
+          -50,
+          18
+        ],
+        [
+          -55,
+          18
+        ],
+        [
+          -16,
+          14
+        ],
+        [
+          -30,
+          0
+        ],
+        [
+          -35,
+          -5
+        ],
+        [
+          -42,
+          -15
+        ],
+        [
+          -40,
+          -22
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          -10,
+          8
+        ],
+        [
+          -20,
+          14
+        ],
+        [
+          -40,
+          25
+        ],
+        [
+          -60,
+          30
+        ],
+        [
+          -77,
+          38
+        ]
+      ]
+    },
+    "yearStart": 1501,
+    "yearEnd": 1867,
+    "direction": "outward",
+    "source": "Eltis & Richardson (2010); SlaveVoyages.org"
+  },
+  {
+    "id": "european-colonization",
+    "name": "European Colonial Expansion",
+    "description": "Age of global European colonization, including settler colonialism, imperial conquest, and resource extraction across the Americas, Africa, Asia, and Oceania.",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -10,
+          38
+        ],
+        [
+          -10,
+          30
+        ],
+        [
+          -20,
+          18
+        ],
+        [
+          -35,
+          -5
+        ],
+        [
+          -10,
+          38
+        ],
+        [
+          -8,
+          35
+        ],
+        [
+          0,
+          30
+        ],
+        [
+          5,
+          18
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          -10,
+          38
+        ],
+        [
+          10,
+          35
+        ],
+        [
+          20,
+          30
+        ],
+        [
+          30,
+          25
+        ],
+        [
+          40,
+          20
+        ],
+        [
+          55,
+          20
+        ],
+        [
+          70,
+          15
+        ],
+        [
+          78,
+          12
+        ]
+      ]
+    },
+    "yearStart": 1500,
+    "yearEnd": 1914,
+    "direction": "outward",
+    "source": "Crosby (1986); Abernethy (2000)"
+  },
+  {
+    "id": "zheng-he-voyages",
+    "name": "Zheng He Treasure Voyages",
+    "description": "Seven Ming Dynasty naval expeditions led by Admiral Zheng He, reaching Southeast Asia, India, Arabia, and East Africa (1405–1433).",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          121,
+          31
+        ],
+        [
+          118,
+          24
+        ],
+        [
+          115,
+          22
+        ],
+        [
+          108,
+          14
+        ],
+        [
+          106,
+          10
+        ],
+        [
+          104,
+          2
+        ],
+        [
+          98,
+          5
+        ],
+        [
+          92,
+          8
+        ],
+        [
+          88,
+          12
+        ],
+        [
+          80,
+          8
+        ],
+        [
+          76,
+          6
+        ],
+        [
+          72,
+          18
+        ],
+        [
+          68,
+          22
+        ],
+        [
+          60,
+          24
+        ],
+        [
+          55,
+          18
+        ],
+        [
+          50,
+          14
+        ],
+        [
+          45,
+          10
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          38,
+          -3
+        ],
+        [
+          40,
+          -10
+        ],
+        [
+          33,
+          -25
+        ],
+        [
+          35,
+          -35
+        ]
+      ]
+    },
+    "yearStart": 1405,
+    "yearEnd": 1433,
+    "direction": "outward",
+    "source": "Levathes (1994); Dreyer (2007)"
+  },
+  {
+    "id": "age-of-exploration",
+    "name": "European Age of Exploration",
+    "description": "Major voyages: Dias (1488 Cape of Good Hope), Columbus (1492 Americas), da Gama (1498 India), Magellan (1519–1522 circumnavigation).",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -9,
+          38
+        ],
+        [
+          -10,
+          35
+        ],
+        [
+          -15,
+          28
+        ],
+        [
+          -18,
+          15
+        ],
+        [
+          5,
+          -5
+        ],
+        [
+          15,
+          -18
+        ],
+        [
+          18,
+          -34
+        ],
+        [
+          25,
+          -35
+        ],
+        [
+          35,
+          -30
+        ],
+        [
+          42,
+          -20
+        ],
+        [
+          50,
+          -15
+        ],
+        [
+          55,
+          5
+        ],
+        [
+          60,
+          12
+        ],
+        [
+          65,
+          15
+        ],
+        [
+          70,
+          18
+        ],
+        [
+          74,
+          15
+        ]
+      ]
+    },
+    "yearStart": 1418,
+    "yearEnd": 1522,
+    "direction": "outward",
+    "source": "Fernández-Armesto (2006); Parry (1981)"
+  }
+]

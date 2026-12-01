@@ -1,0 +1,28 @@
+[
+  {
+    "id": "Q1144693",
+    "title": "Minoan eruption",
+    "description": "major volcanic eruption around 1600 BCE",
+    "yearStart": -1600,
+    "yearEnd": -1600,
+    "lat": 36.41,
+    "lng": 25.4,
+    "category": "disaster",
+    "locationName": "Santorini",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Minoan_eruption",
+    "wikidataQid": "Q1144693"
+  },
+  {
+    "id": "Q1144693",
+    "title": "Minoan eruption",
+    "description": "major volcanic eruption around 1600 BCE",
+    "yearStart": -1600,
+    "yearEnd": -1600,
+    "lat": 36.41,
+    "lng": 25.4,
+    "category": "disaster",
+    "locationName": "Santorini caldera",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Minoan_eruption",
+    "wikidataQid": "Q1144693"
+  }
+]

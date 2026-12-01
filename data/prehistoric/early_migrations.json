@@ -1,0 +1,500 @@
+[
+  {
+    "id": "out-of-africa-southern",
+    "name": "Out of Africa — Southern Route",
+    "description": "Homo sapiens dispersal from East Africa across the Bab el-Mandeb to Arabia, then along the southern coast of Asia to Australia (~70,000–50,000 BCE).",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          35,
+          5
+        ],
+        [
+          35,
+          15
+        ],
+        [
+          40,
+          18
+        ],
+        [
+          45,
+          12
+        ],
+        [
+          50,
+          16
+        ],
+        [
+          55,
+          20
+        ],
+        [
+          60,
+          24
+        ],
+        [
+          65,
+          23
+        ],
+        [
+          70,
+          21
+        ],
+        [
+          75,
+          18
+        ],
+        [
+          80,
+          12
+        ],
+        [
+          85,
+          10
+        ],
+        [
+          90,
+          8
+        ],
+        [
+          95,
+          5
+        ],
+        [
+          100,
+          0
+        ],
+        [
+          105,
+          -3
+        ],
+        [
+          110,
+          -5
+        ],
+        [
+          115,
+          -8
+        ],
+        [
+          120,
+          -8
+        ],
+        [
+          130,
+          -12
+        ],
+        [
+          140,
+          -17
+        ],
+        [
+          145,
+          -20
+        ]
+      ]
+    },
+    "yearStart": -70000,
+    "yearEnd": -50000,
+    "direction": "outward",
+    "source": "Reyes-Centeno et al. (2014); Stringer (2000)"
+  },
+  {
+    "id": "out-of-africa-northern",
+    "name": "Out of Africa — Northern Route",
+    "description": "Homo sapiens entry into Eurasia via the Levant corridor, spreading into Europe and Central Asia (~50,000–40,000 BCE).",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          35,
+          25
+        ],
+        [
+          35,
+          30
+        ],
+        [
+          36,
+          33
+        ],
+        [
+          33,
+          35
+        ],
+        [
+          32,
+          37
+        ],
+        [
+          30,
+          40
+        ],
+        [
+          28,
+          43
+        ],
+        [
+          25,
+          45
+        ],
+        [
+          20,
+          47
+        ],
+        [
+          15,
+          50
+        ],
+        [
+          10,
+          52
+        ],
+        [
+          5,
+          54
+        ],
+        [
+          0,
+          52
+        ],
+        [
+          -5,
+          50
+        ],
+        [
+          -10,
+          48
+        ]
+      ]
+    },
+    "yearStart": -50000,
+    "yearEnd": -40000,
+    "direction": "outward",
+    "source": "Mellars (2006); Fu et al. (2016)"
+  },
+  {
+    "id": "peopling-americas",
+    "name": "Peopling of the Americas",
+    "description": "Migration from Siberia across Beringia into North America, then rapid spread southward along the Pacific coast and interior (~25,000–13,000 BCE).",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          90,
+          55
+        ],
+        [
+          100,
+          60
+        ],
+        [
+          120,
+          65
+        ],
+        [
+          140,
+          65
+        ],
+        [
+          150,
+          65
+        ],
+        [
+          160,
+          64
+        ],
+        [
+          165,
+          62
+        ],
+        [
+          -165,
+          60
+        ],
+        [
+          -155,
+          58
+        ],
+        [
+          -145,
+          55
+        ],
+        [
+          -135,
+          50
+        ],
+        [
+          -125,
+          45
+        ],
+        [
+          -120,
+          40
+        ],
+        [
+          -115,
+          35
+        ],
+        [
+          -110,
+          30
+        ],
+        [
+          -100,
+          20
+        ],
+        [
+          -90,
+          15
+        ],
+        [
+          -80,
+          10
+        ],
+        [
+          -75,
+          0
+        ],
+        [
+          -70,
+          -10
+        ],
+        [
+          -65,
+          -20
+        ],
+        [
+          -60,
+          -30
+        ],
+        [
+          -55,
+          -40
+        ],
+        [
+          -50,
+          -45
+        ]
+      ]
+    },
+    "yearStart": -25000,
+    "yearEnd": -13000,
+    "direction": "outward",
+    "source": "Goebel et al. (2008); Waters (2019)"
+  },
+  {
+    "id": "neanderthal-range",
+    "name": "Neanderthal Expansion",
+    "description": "Neanderthals evolved in Europe and expanded eastward into Central Asia and the Middle East, occupying a vast range during glacial and interglacial periods (~430,000–40,000 BCE).",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -10,
+          40
+        ],
+        [
+          0,
+          45
+        ],
+        [
+          5,
+          48
+        ],
+        [
+          10,
+          50
+        ],
+        [
+          20,
+          48
+        ],
+        [
+          30,
+          45
+        ],
+        [
+          35,
+          40
+        ],
+        [
+          40,
+          35
+        ],
+        [
+          45,
+          32
+        ],
+        [
+          50,
+          35
+        ],
+        [
+          55,
+          38
+        ],
+        [
+          60,
+          42
+        ],
+        [
+          70,
+          50
+        ],
+        [
+          85,
+          52
+        ]
+      ]
+    },
+    "yearStart": -430000,
+    "yearEnd": -40000,
+    "direction": "outward",
+    "source": "Hublin (2009); Higham et al. (2014)"
+  },
+  {
+    "id": "austronesian-expansion",
+    "name": "Austronesian Expansion",
+    "description": "One of the greatest maritime migrations in human history — from Taiwan through Island Southeast Asia into the Pacific, reaching Hawaii, Easter Island, and New Zealand (~3000 BCE–1300 CE).",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          121,
+          23
+        ],
+        [
+          121,
+          18
+        ],
+        [
+          120,
+          14
+        ],
+        [
+          118,
+          10
+        ],
+        [
+          116,
+          5
+        ],
+        [
+          110,
+          0
+        ],
+        [
+          104,
+          -2
+        ],
+        [
+          100,
+          -5
+        ],
+        [
+          115,
+          -8
+        ],
+        [
+          125,
+          -5
+        ],
+        [
+          135,
+          -3
+        ],
+        [
+          140,
+          -5
+        ],
+        [
+          150,
+          -10
+        ],
+        [
+          160,
+          -10
+        ],
+        [
+          170,
+          -12
+        ],
+        [
+          175,
+          -17
+        ],
+        [
+          -175,
+          -18
+        ],
+        [
+          -170,
+          -15
+        ],
+        [
+          -165,
+          -10
+        ],
+        [
+          -160,
+          5
+        ],
+        [
+          -155,
+          15
+        ],
+        [
+          -155,
+          20
+        ],
+        [
+          -140,
+          -10
+        ],
+        [
+          -130,
+          -8
+        ],
+        [
+          -125,
+          -12
+        ],
+        [
+          -120,
+          -20
+        ],
+        [
+          -110,
+          -27
+        ],
+        [
+          165,
+          -20
+        ],
+        [
+          168,
+          -25
+        ],
+        [
+          172,
+          -30
+        ],
+        [
+          175,
+          -35
+        ],
+        [
+          175,
+          -40
+        ]
+      ]
+    },
+    "yearStart": -3000,
+    "yearEnd": 1300,
+    "direction": "outward",
+    "source": "Bellwood (2005); Kirch (2017)"
+  }
+]

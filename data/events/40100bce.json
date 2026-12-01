@@ -1,0 +1,15 @@
+[
+  {
+    "id": "Q28231691",
+    "title": "Campanian Ignimbrite eruption",
+    "description": "VEI 7 Volcanic eruption around 40,000 years BP",
+    "yearStart": -40000,
+    "yearEnd": -40000,
+    "lat": 40.827,
+    "lng": 14.139,
+    "category": "disaster",
+    "locationName": "",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Campanian_Ignimbrite_eruption",
+    "wikidataQid": "Q28231691"
+  }
+]

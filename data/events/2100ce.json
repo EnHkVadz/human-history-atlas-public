@@ -1,0 +1,54 @@
+[
+  {
+    "id": "Q15860072",
+    "title": "Russo-Ukrainian War",
+    "description": "armed conflict between Russia and Ukraine since 2014",
+    "yearStart": 2100,
+    "yearEnd": 2100,
+    "lat": 46.0,
+    "lng": 37.0,
+    "category": "war",
+    "locationName": "Sea of Azov",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war",
+    "wikidataQid": "Q15860072"
+  },
+  {
+    "id": "Q15860072",
+    "title": "Russo-Ukrainian War",
+    "description": "armed conflict between Russia and Ukraine since 2014",
+    "yearStart": 2100,
+    "yearEnd": 2100,
+    "lat": 49.0,
+    "lng": 32.0,
+    "category": "war",
+    "locationName": "Ukraine",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war",
+    "wikidataQid": "Q15860072"
+  },
+  {
+    "id": "Q15860072",
+    "title": "Russo-Ukrainian War",
+    "description": "armed conflict between Russia and Ukraine since 2014",
+    "yearStart": 2100,
+    "yearEnd": 2100,
+    "lat": 45.0,
+    "lng": 34.0,
+    "category": "war",
+    "locationName": "Crimea",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war",
+    "wikidataQid": "Q15860072"
+  },
+  {
+    "id": "Q15860072",
+    "title": "Russo-Ukrainian War",
+    "description": "armed conflict between Russia and Ukraine since 2014",
+    "yearStart": 2100,
+    "yearEnd": 2100,
+    "lat": 47.866666666,
+    "lng": 41.183333333,
+    "category": "war",
+    "locationName": "Rostov Oblast",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war",
+    "wikidataQid": "Q15860072"
+  }
+]

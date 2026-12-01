@@ -1,0 +1,15 @@
+[
+  {
+    "id": "Q4828024",
+    "title": "Avellino eruption",
+    "description": "Plinian eruption of Vesuvius that created Avellino Pumice",
+    "yearStart": -2000,
+    "yearEnd": -2000,
+    "lat": 40.81666667,
+    "lng": 14.43333333,
+    "category": "disaster",
+    "locationName": "Mount Vesuvius",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Avellino_eruption",
+    "wikidataQid": "Q4828024"
+  }
+]

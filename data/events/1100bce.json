@@ -1,0 +1,54 @@
+[
+  {
+    "id": "Q4870490",
+    "title": "Battle of Bitter Lakes",
+    "description": "925 BCE battle",
+    "yearStart": -924,
+    "yearEnd": -924,
+    "lat": 30.268611111,
+    "lng": 32.447222222,
+    "category": "battle",
+    "locationName": "Bitter Lakes",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Bitter_Lakes",
+    "wikidataQid": "Q4870490"
+  },
+  {
+    "id": "Q16132376",
+    "title": "Battle of Mount Zemaraim",
+    "description": "ancient battle",
+    "yearStart": -912,
+    "yearEnd": -912,
+    "lat": 31.98,
+    "lng": 35.283611111,
+    "category": "battle",
+    "locationName": "Mount Hazor",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Mount_Zemaraim",
+    "wikidataQid": "Q16132376"
+  },
+  {
+    "id": "Q10920656",
+    "title": "Zhou–Chu War",
+    "description": "war in ancient China",
+    "yearStart": -960,
+    "yearEnd": -960,
+    "lat": 31.2,
+    "lng": 112.3,
+    "category": "war",
+    "locationName": "Hubei",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Zhou%E2%80%93Chu_War",
+    "wikidataQid": "Q10920656"
+  },
+  {
+    "id": "Q5701325",
+    "title": "Hekla 3 eruption",
+    "description": "the most severe eruption of Hekla circa 1000 BC",
+    "yearStart": -999,
+    "yearEnd": -999,
+    "lat": 63.98333333,
+    "lng": -19.7,
+    "category": "disaster",
+    "locationName": "Hekla",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Hekla_3_eruption",
+    "wikidataQid": "Q5701325"
+  }
+]

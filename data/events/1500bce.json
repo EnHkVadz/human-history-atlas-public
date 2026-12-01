@@ -1,0 +1,28 @@
+[
+  {
+    "id": "Q11908710",
+    "title": "Battle of Arinnanda",
+    "description": "battle between the Hittite Empire and the Kingdom of Arzawa",
+    "yearStart": -1324,
+    "yearEnd": -1324,
+    "lat": 37.93333333,
+    "lng": 27.68333333,
+    "category": "battle",
+    "locationName": "Anatolia",
+    "wikipediaUrl": null,
+    "wikidataQid": "Q11908710"
+  },
+  {
+    "id": "Q130660646",
+    "title": "Hittite Wars of Survival",
+    "description": "c. 1400–1350 BCE wars",
+    "yearStart": -1399,
+    "yearEnd": -1399,
+    "lat": 40.019722222,
+    "lng": 34.615277777,
+    "category": "war",
+    "locationName": "Hatti",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Hittite_Wars_of_Survival",
+    "wikidataQid": "Q130660646"
+  }
+]

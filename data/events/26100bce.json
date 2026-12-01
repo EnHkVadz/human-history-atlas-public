@@ -1,0 +1,15 @@
+[
+  {
+    "id": "Q2745099",
+    "title": "Oruanui eruption",
+    "description": "world's most recent supereruption, of Taupo Volcano, New Zealand",
+    "yearStart": -26000,
+    "yearEnd": -26000,
+    "lat": -38.8,
+    "lng": 175.9,
+    "category": "disaster",
+    "locationName": "Taupō Volcano",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Oruanui_eruption",
+    "wikidataQid": "Q2745099"
+  }
+]

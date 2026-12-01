@@ -1,0 +1,67 @@
+[
+  {
+    "id": "Q849474",
+    "title": "Battle of Qarqar",
+    "description": "battle of the Assyrian conquest of Aram in 853 BCE",
+    "yearStart": -852,
+    "yearEnd": -852,
+    "lat": 35.742646,
+    "lng": 36.330543,
+    "category": "battle",
+    "locationName": "Tell Qarqur",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Qarqar",
+    "wikidataQid": "Q849474"
+  },
+  {
+    "id": "Q16839020",
+    "title": "Battle of Dur-Papsukkal",
+    "description": "battle in 814 BCE",
+    "yearStart": -813,
+    "yearEnd": -813,
+    "lat": 32.5,
+    "lng": 44.5,
+    "category": "battle",
+    "locationName": "Babylonia",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Dur-Papsukkal",
+    "wikidataQid": "Q16839020"
+  },
+  {
+    "id": "Q111651453",
+    "title": "War between Israel and Judah in Moab",
+    "description": "",
+    "yearStart": -848,
+    "yearEnd": -848,
+    "lat": 31.183333333,
+    "lng": 35.7,
+    "category": "war",
+    "locationName": "Al-Karak",
+    "wikipediaUrl": null,
+    "wikidataQid": "Q111651453"
+  },
+  {
+    "id": "Q111651453",
+    "title": "War between Israel and Judah in Moab",
+    "description": "",
+    "yearStart": -848,
+    "yearEnd": -848,
+    "lat": 31.183333333,
+    "lng": 35.7,
+    "category": "war",
+    "locationName": "Moab",
+    "wikipediaUrl": null,
+    "wikidataQid": "Q111651453"
+  },
+  {
+    "id": "Q124051047",
+    "title": "Q124051047",
+    "description": "",
+    "yearStart": -900,
+    "yearEnd": -900,
+    "lat": 31.532569,
+    "lng": 35.099825,
+    "category": "disaster",
+    "locationName": "Kingdom of Judah",
+    "wikipediaUrl": null,
+    "wikidataQid": "Q124051047"
+  }
+]
